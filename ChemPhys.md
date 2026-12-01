@@ -3,7 +3,7 @@ name: ChemPhys
 topic: Chemometrics and Computational Physics
 maintainer: Katharine Mullen
 email: katharine.mullen@stat.ucla.edu
-version: 2026-10-13
+version: 2026-11-30
 source: https://github.com/cran-task-views/ChemPhys/
 ---
 
@@ -78,8 +78,7 @@ if a new package or function should be mentioned here.
     includes also some other multiway methods: PCAn (Tucker-n) and
     PARAFAC/CANDECOMP.
 -   Multivariate curve resolution alternating least squares (MCR-ALS) is
-    implemented in the package
-    `r pkg("ALS", priority = "core")`.
+    implemented in the package `r pkg("ALS", priority = "core")`.
 -   The `r bioc("alsace")` package provides MCR-ALS support
     for Liquid chromatography with PhotoDiode Array Detection (LC-DAD)
     data with many injections, with features for peak alignment and
@@ -93,6 +92,8 @@ if a new package or function should be mentioned here.
     Parallel Factor Analysis of fluorescence excitation-emission
     matrices and provides auxillary functions relevant to analysis of
     natural waters.
+-   `r github("tomwenseleers/logconNMF/")` allows for simultaneous log-concave
+   nonnegative matrix factorisation. 
 
 ### Partial Least Squares
 
@@ -332,6 +333,10 @@ if a new package or function should be mentioned here.
 -   `r pkg("GCalignR")` aligns peaks based on peak retention times and matches homologous peaks across samples. 
 -   The `r pkg("LCMSQA")` package provides tools to check the quality of liquid chromatograph/mass spectrometry (LC/MS) experiments.
 -   `r pkg("RGCxGC")` is a toolbox for the analysis of bidimensional gas chromatography data.
+-   The [apLCMS](http://web1.sph.emory.edu/apLCMS/) package is designed
+    for the processing of LC/MS based metabolomics data.
+-   `r github("tomwenseleers/GCMSprime/")` provides GC/MS deconvolution for either single samples or large multisample batches,
+    using log-concave peak shape constraints per sample, with overdispersed Poisson noise or other exponential family noise models. 
 
 ### Mass Spectrometry
 
@@ -350,8 +355,6 @@ if a new package or function should be mentioned here.
 -   The Bioconductor packages `r bioc("MassSpecWavelet")`,
     `r bioc("PROcess")`, and `r bioc("xcms")`
     are designed for the analysis of mass spectrometry data.
--   The [apLCMS](http://web1.sph.emory.edu/apLCMS/) package is designed
-    for the processing of LC/MS based metabolomics data.
 -   The [xMSanalyzer](http://sourceforge.net/projects/xmsanalyzer/)
     package allows merging [apLCMS](http://web1.sph.emory.edu/apLCMS/)
     sample processing results from multiple sets of parameter settings,
